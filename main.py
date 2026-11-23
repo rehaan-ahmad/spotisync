@@ -16,13 +16,16 @@ import os
 import sys
 
 from parse_csv import parse_spotify_csv
-from ytmusic import sync_to_ytmusic
+
 from rich.console import Console
 
 console = Console()
 
 
 def main():
+    # Import the refactored sync function
+    from spotisync.lib.sync import sync_to_ytmusic
+    # The rest of the function remains unchanged
     parser = argparse.ArgumentParser(
         prog="spotisync",
         description="Sync your Spotify liked songs & playlists to YouTube Music.",
