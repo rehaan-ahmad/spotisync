@@ -1,0 +1,12 @@
+*.csv
+*.json
+!package.json
+!package-lock.json
+!vercel.json
+*.py
+spotisync/
+__pycache__/
+requirements.txt
+.env*
+.kilo/
+*.md

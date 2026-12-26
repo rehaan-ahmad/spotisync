@@ -1,6 +1,6 @@
-# 📖 SpotiSync — Usage Guide
+# SpotiSync legacy Python CLI
 
-This document walks you through the entire process of syncing your Spotify library to YouTube Music, from start to finish.
+For the browser app and Vercel setup, see the [README](README.md). These instructions apply only to the original local CLI.
 
 ---
 
